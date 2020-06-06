@@ -1,9 +1,9 @@
   * [Moonlight](https://github.com/MoonLightSuite/MoonLight/wiki)
   * [Script Syntax]()
-  * Matlab
+  * [Matlab]()
     * [Installation]()
     * [Example]()
-  * Python
+  * [Python]()
     * [Installation]()
     * [Example]()
   * [License](https://github.com/MoonLightSuite/MoonLight/wiki/License)
