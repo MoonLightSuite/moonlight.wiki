@@ -6,5 +6,6 @@
   * [Python](https://github.com/MoonLightSuite/MoonLight/wiki/Python)
     * [Installation]()
     * [Example]()
+  * [Benchmarks]()
   * [Roadmap]()
   * [License](https://github.com/MoonLightSuite/MoonLight/wiki/License)
