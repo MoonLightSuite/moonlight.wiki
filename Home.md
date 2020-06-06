@@ -10,4 +10,4 @@ Choosing the Boolean semantics the tool returns a Boolean satisfaction signal, t
 -->
 We have defined two wrappers around the Java MoonLight implementation, one for Python and one for Matlab. Please consider the dedicated section for more details.
 
-
+## Cite
