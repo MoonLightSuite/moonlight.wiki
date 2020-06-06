@@ -15,7 +15,7 @@ First of all, you need to get the executable for Python or Matlab.
 You can
 - download the executable from this [link]() 
 - compile the source code. 
-#### Compile the source code
+#### Compiling the source code
 First, you need to clone this repository 
 
 `$ git clone https://github.com/MoonLightSuite/MoonLight.git`
