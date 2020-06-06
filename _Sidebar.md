@@ -6,4 +6,4 @@
   * [Python]()
     * [Installation]()
     * [Example]()
-  * [License](https://github.com/MoonLightSuite/MoonLight/blob/master/LICENSE)
+  * [License](https://github.com/MoonLightSuite/MoonLight/wiki/License)
