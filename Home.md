@@ -23,7 +23,7 @@ First, you need to clone our repository
 
 or download it ([link](https://github.com/MoonLightSuite/MoonLight/archive/master.zip)).
  
-then you need to compile it by executing the following Gradle tasks in a prompt window 
+Then you need to compile it by executing the following Gradle tasks in a prompt window 
 
 `$ ./gradlew clean` \
 `$ ./gradlew distribute`\
