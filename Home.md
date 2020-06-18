@@ -11,26 +11,32 @@ Choosing the Boolean semantics the tool returns a Boolean satisfaction signal, t
 ## Wrappers
 We have defined two wrappers around the Java MoonLight implementation, one for [Python](https://github.com/MoonLightSuite/MoonLight/wiki/Python) and one for [Matlab](https://github.com/MoonLightSuite/MoonLight/wiki/Matlab). Please consider the dedicated section for more details.
 ## Getting Started 
-First of all, you need to get or generate the executable for Python or Matlab. 
+First, you need to download JAVA and set the environmental variable
+
+`JAVA_HOME= path to JAVA home directory`
+
+Then you need to get or generate the executable for Python or Matlab. 
 You can
-- download the executable from this [link]() 
-- compile the source code. 
+- downloading the executable from this [link]() 
+- compiling the source code. 
+
 #### Compiling the source code
-First, you need to clone this repository 
+First, you need to clone our git repository
 
 `$ git clone https://github.com/MoonLightSuite/MoonLight.git`
 
-or download it ([link](https://github.com/MoonLightSuite/MoonLight/archive/master.zip)). 
-Then you need to compile it by using the Gradle wrapper. Please execute the following code from a command line window 
+or download it ([link](https://github.com/MoonLightSuite/MoonLight/archive/master.zip)).
+ 
+If you clone it, then you need to compile it executing the following code in a promt window 
 
 `$ ./gradlew clean` \
 `$ ./gradlew distribute`\
 `$ ./gradlew release`
 
 this tasks will generate a folder named __distribution__ which contains three folders: 
-- java: it contains the moonlight.jar 
-- matlab: it contains all the necessary files to execute Moonlight form Matlab and some examples
-- python: it contains all the necessary files to execute Moonlight form Python and some examples
+- _java:_ it contains the moonlight.jar 
+- _matlab:_ it contains all the necessary files to execute Moonlight form Matlab and some examples
+- _python:_ it contains all the necessary files to execute Moonlight form Python and some examples
 
 visit the dedicated section for more information.
 
