@@ -38,6 +38,8 @@ this tasks will generate a folder named __distribution__ which contains three fo
 - _matlab:_ it contains all the necessary files to execute Moonlight form Matlab and some examples
 - _python:_ it contains all the necessary files to execute Moonlight form Python and some examples
 
-visit the dedicated section for more information.
+Please visit the dedicated section if you need more information:
+- [Matlab]() 
+- [Python]() 
 
 
