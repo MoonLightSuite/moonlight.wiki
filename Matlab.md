@@ -67,7 +67,7 @@ boolFutureMonitorResult =
 ### Spatial-temporal Example
 Let start from a simple example (_sensorNetworkTestScript.m_) stored in _SpatioTemporalExamples/SensorNetworkExamples/_
 
-In this case we define the MoonLight Script directly in the Matlab Script, see below: 
+In this case, we define the MoonLight Script directly in the Matlab Script, see below: 
 
 ``` 
 clear;
@@ -98,10 +98,13 @@ result = boolSpTempMonitor.monitor(spatialModel,time,values);
 
 ``` 
 Similarly to the temporal example there are 5 steps:
-- STEP 1: define a Spatial-temporal signal.
+- STEP 1: define a Spatial-temporal signal. This signal is stored in dataInput.mat and it is composed of three parts: 
+    - time:
+    - spatialModel:
+    - values:
 
-- STEP 2: loading the Moonlight Script. In this case we load the script saved in a stringArray variable named `script`
-- STEP 3 (optional): we can decide to change the domain of the script on the fly by using one of the two methods `setMinMaxDomain()`  or `setBooleanDomain()` to set the MinMax or Boolean Domain, respectively.
+- STEP 2: loading the Moonlight Script. In this case, we load the script saved in a stringArray variable named `script`
+- STEP 3 (optional): we can change the domain of the script on the fly by using one of the two methods `setMinMaxDomain()`  or `setBooleanDomain()` to set the MinMax or Boolean Domain, respectively.
 - STEP 4: getting the monitor associated with a target formula. We use the method `getMonitor("MyFirstFormula")` which accepts the string of the formula name we want to use. 
-- STEP 5: finally we can use the generated monitor (boolSpTempMonitor) to monitor each compatible Spatial-temporal signal
+- STEP 5: finally we can use the generated monitor (boolSpTempMonitor) to monitor each compatible Spatial-temporal signal. We use the `monitor` method which accept the spatial-temporal signal (i.e., spatialModel, time and  values). The result is... 
 
