@@ -39,7 +39,7 @@ this tasks will generate a folder named __distribution__ which contains three fo
 - _python:_ it contains all the necessary files to execute Moonlight form Python and some examples
 
 Please visit the dedicated section if you need more information:
-- [Matlab]() 
-- [Python]() 
+- [Matlab](https://github.com/MoonLightSuite/MoonLight/wiki/Matlab) 
+- [Python](https://github.com/MoonLightSuite/MoonLight/wiki/Python) 
 
 
