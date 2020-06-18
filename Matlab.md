@@ -103,8 +103,9 @@ Similarly to the temporal example there are 5 steps:
     - spatialModel:
     - values:
 
-- STEP 2: loading the Moonlight Script. In this case, we load the script saved in a stringArray variable named `script`
+- STEP 2: loading the Moonlight Script. In this case, we load the script saved in a string array variable named `script`. We use the method `loadFromText` of the class `ScriptLoader`.
 - STEP 3 (optional): we can change the domain of the script on the fly by using one of the two methods `setMinMaxDomain()`  or `setBooleanDomain()` to set the MinMax or Boolean Domain, respectively.
-- STEP 4: getting the monitor associated with a target formula. We use the method `getMonitor("MyFirstFormula")` which accepts the string of the formula name we want to use. 
-- STEP 5: finally we can use the generated monitor (boolSpTempMonitor) to monitor each compatible Spatial-temporal signal. We use the `monitor` method which accept the spatial-temporal signal (i.e., spatialModel, time and  values). The result is... 
+- STEP 4: getting the monitor associated with a target formula. We use the method `getMonitor("MyFirstFormula")` which accepts as an argument the name of the formula that we want to use. 
+- STEP 5: finally, we use the generated monitor (i.e., `boolSpTempMonitor`) to monitor a compatible Spatial-temporal signal. We use the `monitor` method which accepts the spatial-temporal signal (i.e., spatialModel, time and  values). 
+The result is... 
 
