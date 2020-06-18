@@ -27,10 +27,10 @@ Then you need to compile it by using the Gradle wrapper. Please execute the foll
 `$ ./gradlew distribute`\
 `$ ./gradlew release`
 
-this tasks will generate a folder named <__distribution__> which contains three folders: 
-- <java>: it contains the moonlight.jar 
-- <matlab>: it contains all the necessary files to execute Moonlight form Matlab and some examples
-- <python>: it contains all the necessary files to execute Moonlight form Python and some examples
+this tasks will generate a folder named __distribution__ which contains three folders: 
+- java: it contains the moonlight.jar 
+- matlab: it contains all the necessary files to execute Moonlight form Matlab and some examples
+- python: it contains all the necessary files to execute Moonlight form Python and some examples
 
 visit the dedicated section for more information.
 
