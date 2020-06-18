@@ -2,6 +2,7 @@
 The installation script (_install.m_) is contained in _distribution/matlab_. You can execute it once. 
 
 ## Getting Started
+### Temporal Example
 Let start from a simple example (_multipleMonitorSimple.m_) that you can find in _example/TemporalExamples/SimpleExamples/_
 
 The script which defines formulas, domain, and type, is contained in _multipleMonitor.mls_.
@@ -50,4 +51,6 @@ Pay attention to comments. As you can see there are 5 steps:
 - STEP 2: loading the Moonlight Script from a file named _multipleMonitors.mls_ and contained in the same folder as our Matlab script. We use the method `loadFromFile` of the Matlab class `ScriptLoader` 
 - STEP 3 (optional): we can decide to change the domain of the script on the fly by using one of the two methods `setMinMaxDomain()`  or `setBooleanDomain()` to set the MinMax or Boolean Domain, respectively.
 - STEP 4: getting the monitor associated with a target formula. We use the method `getMonitor("future")` which accepts the string of the formula name we want to use. 
-- STEP 5: finally we can use the generated monitor (boolFutureMonitor) to monitor each compatible tempora signal
+- STEP 5: finally we can use the generated monitor (boolFutureMonitor) to monitor each compatible temporal signal
+
+### Spatial-temporal Example
