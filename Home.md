@@ -23,11 +23,11 @@ First, you need to clone this repository
 or download it ([link](https://github.com/MoonLightSuite/MoonLight/archive/master.zip)). 
 Then you need to compile it by using the Gradle wrapper. Please execute the following code from a command line window 
 
-`$ gradlew clean`
-`$ gradlew distribute`
-`$ gradlew release`
+`$ ./gradlew clean` \
+`$ ./gradlew distribute`\
+`$ ./gradlew release`
 
-this task will generate a folder named __distribution__ which contains all the executable of Matlab and Python and several examples.
+this tasks will generate a folder named __distribution__ which contains all the executable of Matlab and Python and several examples.
 
 
 
