@@ -16,24 +16,20 @@ First, you need to download JAVA and set the environmental variable
 `JAVA_HOME= path to JAVA home directory`
 
 Then you need to get or generate the executable for Python or Matlab. 
-You can
-- downloading the executable from this [link]() 
-- compiling the source code. 
 
-#### Compiling the source code
-First, you need to clone our git repository
+First, you need to clone our repository
 
 `$ git clone https://github.com/MoonLightSuite/MoonLight.git`
 
 or download it ([link](https://github.com/MoonLightSuite/MoonLight/archive/master.zip)).
  
-If you clone it, then you need to compile it executing the following code in a promt window 
+then you need to compile it by executing the following Gradle tasks in a prompt window 
 
 `$ ./gradlew clean` \
 `$ ./gradlew distribute`\
 `$ ./gradlew release`
 
-this tasks will generate a folder named __distribution__ which contains three folders: 
+This tasks will generate a folder named __distribution__ which contains three folders: 
 - _java:_ it contains the moonlight.jar 
 - _matlab:_ it contains all the necessary files to execute Moonlight form Matlab and some examples
 - _python:_ it contains all the necessary files to execute Moonlight form Python and some examples
