@@ -10,8 +10,8 @@ Choosing the Boolean semantics the tool returns a Boolean satisfaction signal, t
 -->
 ## Wrappers
 We have defined two wrappers around the Java MoonLight implementation, one for [Python](https://github.com/MoonLightSuite/MoonLight/wiki/Python) and one for [Matlab](https://github.com/MoonLightSuite/MoonLight/wiki/Matlab). Please consider the dedicated section for more details.
-## Use the tool 
-First of all, you need to get the executable for Python or Matlab. 
+## Getting Started 
+First of all, you need to get or generate the executable for Python or Matlab. 
 You can
 - download the executable from this [link]() 
 - compile the source code. 
@@ -21,9 +21,11 @@ First, you need to clone this repository
 `$ git clone https://github.com/MoonLightSuite/MoonLight.git`
 
 or download it ([link](https://github.com/MoonLightSuite/MoonLight/archive/master.zip)). 
-Then you need to compile it by using the Gradle wrapper 
+Then you need to compile it by using the Gradle wrapper. Please execute the following code from a command line window 
 
+`$ gradlew clean`
 `$ gradlew distribute`
+`$ gradlew release`
 
 this task will generate a folder named __distribution__ which contains all the executable of Matlab and Python and several examples.
 
