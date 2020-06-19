@@ -1,5 +1,5 @@
   * [Moonlight](https://github.com/MoonLightSuite/MoonLight/wiki)
-  * [Script Syntax]()
+  * [Script Syntax](https://github.com/MoonLightSuite/MoonLight/wiki/Script-Syntax)
   * [Matlab](https://github.com/MoonLightSuite/MoonLight/wiki/Matlab)
     * [Installation](https://github.com/MoonLightSuite/MoonLight/wiki/Matlab#installation)
     * [Getting Started](https://github.com/MoonLightSuite/MoonLight/wiki/Matlab#getting-started)
