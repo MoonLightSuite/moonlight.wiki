@@ -119,5 +119,5 @@ The result is a matrix a number of row equals the location size (10 in this case
 result(3,:,1) =  [ 1     2     3     4     5     6     7 ]
 result(3,:,2) = [-0.0309    0.0274    0.3574    0.3999    0.4448    0.3263    0.3564]
 ``` 
-result(3,:,1) is the vector of time points
-result(3,:,2) is the value of the minmax semantics of P3 at each time points of result(3,:,1) at location 3.
+- result(3,:,1) is the vector of time points
+- result(3,:,2) is the value of the minmax semantics of P3 at each time points of result(3,:,1) at location 3.
