@@ -1,5 +1,6 @@
 ## Installation
-The installation script (_install.m_) is contained in _distribution/matlab_. You can execute it once. 
+The installation script (_install.m_) is contained in _distribution/matlab_.
+You need to execute it once. 
 
 ## Getting Started
 ### Temporal Example
@@ -46,7 +47,7 @@ boolFutureMonitor = moonlightScript.getMonitor("future");
 boolFutureMonitorResult = boolFutureMonitor.monitor(time,values);
 ```
 
-Pay attention to comments. As you can see there are 5 steps: 
+As you can see there are 5 steps: 
 - STEP 1: define a temporal signal. 
 - STEP 2: loading the Moonlight Script from a file named _multipleMonitors.mls_ and contained in the same folder as our Matlab script. We use the method `loadFromFile` of the Matlab class `ScriptLoader`. There is also another method named `loadFromText` that allow us to load a script directly from a StringArray define with Matlab. Please refer to the Spatial-temporal Example below for more information. 
 - STEP 3 (optional): we can decide to change the domain of the script on the fly by using one of the two methods `setMinMaxDomain()`  or `setBooleanDomain()` to set the MinMax or Boolean Domain, respectively.
