@@ -1,5 +1,4 @@
 A monitor in MoonLight is specified via a MoonLight script.\
-Consider the following
 ```
 (1) signal { int nodeType;  real battery;  real temperature; } 
 (2) space { edges { int hop; real dist; }  } 
