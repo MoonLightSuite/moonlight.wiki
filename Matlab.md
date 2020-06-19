@@ -75,7 +75,7 @@ clear;
 close all;
 
 %% STEP 1: define a spatial-temporal signal.
-numSteps        = 10;   % number of frames
+numSteps        = 7;   % number of frames
 num_nodes       = 10;    % number of nodes
 framePlot = false; % to enable or disable the plot of the graph
 % see the sensorModel function for the description of the output
@@ -84,8 +84,10 @@ framePlot = false; % to enable or disable the plot of the graph
 script= [
 "signal { int nodeType; real battery; real temperature; }",...
 "space {edges { int hop; real dist; }}",...
-"domain boolean;",... 
-"formula P1 = ( nodeType==3 ) reach (hop)[0, 5] ( nodeType==1 ) ;"
+"domain minmax;",... 
+"formula P1 = ( nodeType==3 ) reach (hop)[0, 1] ( nodeType==1 | nodeType==2 ) ;",...
+"formula P2 = escape(hop)[5,inf] (battery > 0.5) ;",...
+"formula P3 = somewhere(dist)[0,300] (battery > 0.5))"
 ];
 
 %% STEP 2: loading the Moonlight Script for a stringArray variable (i.e., script)
@@ -95,7 +97,7 @@ moonlightScript = ScriptLoader.loadFromText(script);
 % moonlightScript.setMinMaxDomain();
 
 %% STEP 4: getting the monitor associated with a target formula
-boolSpTempMonitor = moonlightScript.getMonitor("MyFirstFormula");
+boolSpTempMonitor = moonlightScript.getMonitor("P3");
 
 %% STEP 5: monitor the signal 
 result = boolSpTempMonitor.monitor(spatialModel,time,values);
@@ -106,7 +108,7 @@ Similarly to the temporal example, there are 5 steps:
     - time: an array of time points at which observations are provided;
     - spatialModel: an array of MATLAB specifying the spatial structure (a graph structures) at each point in time;
     - values: a map (a cell array), with a cell for each node. In each cell, there is a matrix (n×m) where each row 
-represents the values of the signals at the timepoints specified by time (with n equal to the number of time points and m the number of the considered signals)
+represents the values of the signals at the time points specified by time (with n equal to the number of time points and m the number of the considered signals)
 
 - STEP 2: loading the Moonlight Script. In this case, we load the script saved in a string array variable named `script`. We use the method `loadFromText` of the class `ScriptLoader`.
 - STEP 3 (optional): we can change the domain of the script on the fly by using one of the two methods `setMinMaxDomain()`  or `setBooleanDomain()` to set the MinMax or Boolean Domain, respectively.
