@@ -37,16 +37,18 @@ As expected, the interpretation of atomic formulas depends on the domain of the 
 #### Temporal Properties 
 Temporal properties are specified via the standard until and since operators from which we can derive the future eventually and always operators and the corresponding past variants, once and historically.
 
-All  these  operators  may  take  an  interval  of  the  form [exp1,exp2] to define where the property should be evaluated. Such an interval can be omitted in case of unbounded temporal operators.
+All these operators may take an interval of the form [exp1,exp2] to define where the property should be evaluated. Such an interval can be omitted in case of unbounded temporal operators.
+
 Examples:\
 ```
 formula phi1 = eventually[1,2](battery > 0.5)
-formula phi2 = globally[3,4](X > 2)
+formula phi2 = globally(X > 2)
 formula phi3 = once[1,2](battery > 0.5)
 formula phi4 = historically[3,4](X > 2)
 ```
 
 #### Spatio-temporal Properties
+
 Examples:\
 ```
 formula atom = (nodeType==3) ;
@@ -65,5 +67,27 @@ formula Pbattery = !atom => {!atom reach (hop)[0, 2] (battery > 0.5)};
 
 formula PT2 = everywhere(dist)[0, inf]{eventually[0,5](battery > 0.5)}
 ```
-Spatial modalities, instead, arereachandescapeoperators, and the deriv-able operatorssomewhereandeverywhere. All these operators may be decoratedwith adistance expressionand adistance interval. The distance expression con-sists of an expression that is used to compute thelengthof an edge. If omitted,the real value1.0is used. Let us consider the following property of the script:P1 = (nodeType==3)reach(hop)[0, 1]{(nodeType==1)|(nodeType==2)}P1holds if from a node of type3(anend device), we can reach a node of type1or2(acoordinatoror a router), following a path in the spatial graph such thatthehopdistance along this path (i.e. its number of edges) is not bigger than 1.This property specifies that”end device should be directly connected to a routeror the coordinator”.Thereachoperator allows us to express properties related to the existenceof a path. The other operator of STREL,escape, can be used to express theability of move away from a given point. Let us consider the following property:P2 = escape(hop)[5,inf] (battery > 0.5)P2 states that from a given location, we can find a path of (hop) length atleast 5 such that all nodes along the path have a battery level greater than 0.5,i.e. that a message will be forwarded along a connection with no risk of powerfailure.To  specify  propertiesarounda  given  location,  operatorssomewhereandeverywherecan be used. For instance, we can consider the following property:P3 = somewhere(dist)[0,300] (battery > 0.5))P3 is satisfied (at a given location) whenever there is a node at a distance between0and300having  abatterygreater  than0.5.  In  this  formula  the  distanceis  computed  by  summing  the  valuedistof  traversed  edges.  Theeverywhereoperators works in a similar way, however it requires that its subformula holdsin all nodes satisfying the distance constraints.Note that bothreachandescapeare existential operators, as they predi-cate the existence of a path with certain properties, and all the properties are
-6E. Bartocci, L. Bortolussi, M. Loreti, L. Nenzi, and S. Silvettiinterpreted at a given location, at a given time. Temporal and spatial operatorscan be nested as for example:PT1 = everywhere(dist)[0, 10]{eventually[0,5](battery > 0.5)}We show a second example later but for more details and examples aboutSTREL, we refer to [6] and the tool documentation.
+Spatial modalities, instead, are reach and escape operators, and the derivable operators somewhere and everywhere. All these operators may be decorated with a distance expression and a distance interval. The distance expression consists of an expression that is used to compute the length of an edge. If omitted, the real value 1.0 is used. Let us consider the following property 
+
+```
+P1 = (nodeType==3)reach(hop)[0, 1]{(nodeType==1)|(nodeType==2)}
+```
+P1 holds if from a node of type3(an end device), we can reach a node of type1 or 2(a coordinatoror a router), following a path in the spatial graph such that the hop distance along this path (i.e. its number of edges) is not bigger than 1.
+
+The other operator of STREL, escape, can be used to express the ability of move away from a given point. Let us consider the following property
+
+```
+P2 = escape(hop)[5,inf] (battery > 0.5)
+```
+P2 states that from a given location, we can find a path of (hop) length at least 5 such that all nodes along the path have a battery level greater than 0.5
+To specify properties around a  given location,  operators somewhere and everywhere can be used. 
+```
+P3 = somewhere(dist)[0,300] (battery > 0.5))
+```
+P3 is satisfied (at a given location) whenever there is a node at a distance between 0 and 300 having  a battery greater  than 0.5.
+
+The everywhere operators work in a similar way, however, it requires that its subformula all nodes satisfying the distance constraints.
+```
+P4 = everywhere(dist)[0, 10]{eventually[0,5](battery > 0.5)}
+```
+More details and examples about STREL can be found [here]()
