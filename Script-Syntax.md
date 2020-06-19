@@ -1,5 +1,5 @@
 A monitor in MoonLight is specified via a MoonLight script.
-It supports the specification of properties written with the Reach and Escape Logic (STREL).
+It supports the specification of properties written with the Reach and Escape Logic ([STREL](https://dl.acm.org/doi/10.1145/3127041.3127050)).
 ```
 1| signal { int nodeType;  real battery;  real temperature; } 
 2| space { edges { int hop; real dist; }  } 
@@ -84,4 +84,4 @@ P4 = everywhere(dist)[0, 10]{eventually[0,5](battery > 0.5)}
 ```
 P4  holds if each node can reach a node in less than 10 hops where the battery is greater than 0.5 in at least one time step in the next 5 time units.
 
-More details and examples about STREL can be found [here](https://dl.acm.org/doi/10.1145/3127041.3127050)
+More details and examples about STREL can be found [here](https://dl.acm.org/doi/10.1145/3127041.3127050).
