@@ -1,4 +1,5 @@
 A monitor in MoonLight is specified via a MoonLight script.
+It supports the specification of properties written with the Reach and Escape Logic (STREL).
 ```
 1| signal { int nodeType;  real battery;  real temperature; } 
 2| space { edges { int hop; real dist; }  } 
@@ -9,7 +10,10 @@ A monitor in MoonLight is specified via a MoonLight script.
 ```
 
 ## Script Description 
-The script (line 1) starts with the definition of the domains of the input signal. We recall that STREL is interpreted over spatio-temporal signals. In our scenario, these values are: the type of node, the temperature level, and the battery level.
+The script (line 1) starts with the definition of the domains of the input signal. We recall that STREL is interpreted over spatio-temporal signals. In our example, these values are:
+- the type of node (nodeType)
+- the battery level (battery)
+- the temperature level (temperature)
 
 As domains, the node type is represented by an integer (int) and the battery and temperature by real values (real). Spatial structures in STREL can change over time. This enables to model the behaviour of the mobile nodes in our example by updating edges and edge labels.
 The edges can have more than one label with different domain. These are defined in line 2 of our example. 
