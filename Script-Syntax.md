@@ -1,15 +1,15 @@
-A monitor in MoonLight is specified via a MoonLight script.\
+A monitor in MoonLight is specified via a MoonLight script.
 ```
-(1) signal { int nodeType;  real battery;  real temperature; } 
-(2) space { edges { int hop; real dist; }  } 
-(3) domain boolean;
-(4) formula atom = (nodeType==3);
-(5) formula P1 = atom reach(hop)[0, 1] {(nodeType==1) |  (nodeType==2)};
-(6) formula Ppar(int k) = atom reach(hop)[0, k] (nodeType== 2);
+1| signal { int nodeType;  real battery;  real temperature; } 
+2| space { edges { int hop; real dist; }  } 
+3| domain boolean;
+4| formula atom = (nodeType==3);
+5| formula P1 = atom reach(hop)[0, 1] {(nodeType==1) |  (nodeType==2)};
+6| formula Ppar(int k) = atom reach(hop)[0, k] (nodeType== 2);
 ```
 
 ## Script Description 
-The script (line 1) starts with the definition of the domains of input signal. We recall that STREL is interpreted over spatio-temporal signals. In our scenario, these values are: the type of node, the temperature level, and the battery level.
+The script (line 1) starts with the definition of the domains of the input signal. We recall that STREL is interpreted over spatio-temporal signals. In our scenario, these values are: the type of node, the temperature level, and the battery level.
 
 As domains, the node type is represented by an integer (int) and the battery and temperature by real values (real). Spatial structures in STREL can change over time. This enables to model the behaviour of the mobile nodes in our example by updating edges and edge labels.
 The edges can have more than one label with different domain. These are defined in line 2 of our example. 
