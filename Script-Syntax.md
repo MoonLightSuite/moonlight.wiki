@@ -39,7 +39,7 @@ Temporal properties are specified via the standard __until__ and __since__ opera
 
 All these operators may take an interval of the form [exp1,exp2] to define where the property should be evaluated. Such an interval can be omitted in case of unbounded temporal operators.
 
-Examples:\
+Examples:
 ```
 formula phi1 = eventually[1,2](battery > 0.5)
 formula phi2 = globally(X > 2)
