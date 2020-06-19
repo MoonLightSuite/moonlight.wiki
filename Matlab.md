@@ -97,11 +97,10 @@ moonlightScript = ScriptLoader.loadFromText(script);
 % moonlightScript.setMinMaxDomain();
 
 %% STEP 4: getting the monitor associated with a target formula
-boolSpTempMonitor = moonlightScript.getMonitor("P3");
+spTempMonitor = moonlightScript.getMonitor("P3");
 
 %% STEP 5: monitor the signal 
-result = boolSpTempMonitor.monitor(spatialModel,time,values);
-
+result = spTempMonitor.monitor(spatialModel,time,values);
 ``` 
 Similarly to the temporal example, there are 5 steps:
 - STEP 1: define a spatio-temporal signal. This signal is stored in dataInput.mat and it is composed of three parts: 
@@ -112,7 +111,7 @@ represents the values of the signals at the time points specified by time (with 
 
 - STEP 2: loading the Moonlight Script. In this case, we load the script saved in a string array variable named `script`. We use the method `loadFromText` of the class `ScriptLoader`.
 - STEP 3 (optional): we can change the domain of the script on the fly by using one of the two methods `setMinMaxDomain()`  or `setBooleanDomain()` to set the MinMax or Boolean Domain, respectively.
-- STEP 4: getting the monitor associated with a target formula. We use the method `getMonitor("MyFirstFormula")` which accepts as an argument the name of the formula that we want to use. 
+- STEP 4: getting the monitor associated with a target formula. We use the method `getMonitor("P3")` which accepts as an argument the name of the formula that we want to use. 
 - STEP 5: finally, we use the generated monitor (i.e., `boolSpTempMonitor`) to monitor a compatible spatio-temporal signal. We use the `monitor` method which accepts the spatio-temporal signal (i.e., spatialModel, time and  values). 
-The result is... 
+The result is a matrix a number of row equals the location size (10 in this case). Each row stores the temporal signal of the property in that location. We recall that a temporal signal is a matrix: the first column represents the time points and the second column the value of the semantics at each time points. 
 
