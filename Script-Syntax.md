@@ -10,17 +10,23 @@ It supports the specification of properties written with the Reach and Escape Lo
 ```
 
 ## Script Description 
+### Definition of input signal domains (line 1)
 The script (line 1) starts with the definition of the domains of the input signal. We recall that STREL is interpreted over spatio-temporal signals. In our example, these values are:
 - the type of node (nodeType)
 - the battery level (battery)
 - the temperature level (temperature)
 
-As domains, the node type is represented by an integer (int) and the battery and temperature by real values (real). Spatial structures in STREL can change over time. This enables to model the behaviour of the mobile nodes in our example by updating edges and edge labels.
-The edges can have more than one label with different domain. These are defined in line 2 of our example. 
-In this case we have two labels: hop having type int domain, and dust with type real. Note that, if one is only interested in temporal properties, this part is omitted in the script. 
+As domains, the node type is represented by an integer (int) and the battery and temperature by real values (real).
 
+### Definition of  Spatial structures domain (line 3)
+Spatial structures in STREL can change over time. This enables to model the behaviour of the mobile nodes in our example by updating edges and edge labels.
+The edges can have more than one label with different domain. These are defined in line 2 of our example. 
+In this case, we have two labels: hop having type int domain, and dust with type real. Note that, if one is only interested in temporal properties, this part is omitted in the script. 
+
+### Definition of monitoring semantics (line 4-6)
 MoonLight,  like  STREL,  supports different semantics for monitoring.  A user can specify the desired one by indicating the specific monitoring domain (line 3). Currently, MoonLight supports qualitative (boolean) and quantitative (minmax) semantics of STREL.
 
+### Definition of formulas (line 2)
 After this initial declarations, a script contains the list of formulas that can be monitored (lines 4-6). Formulas can have parameters that are instantiated when monitoring is performed. A formula can be used within another formula.
 
 ### Syntax of formulas 
