@@ -56,7 +56,7 @@ formula phi3 = once[1,2](battery > 0.5)
 formula phi4 = historically[3,4](X > 2)
 formula phi5(real a, real b) = historically[3+a,4+a](X > b)
 ```
-There is also the possibility of define formulas with parameters. Consider, for example, phi5 where we use 2 real parameters a and b.
+There is also the possibility of define formulas with parameters. Consider for example phi5 where there are 2 real parameters: a and b.
 
 #### Spatio-temporal Properties
 Spatial modalities, instead, are __reach__ and __escape__ operators, and the derivable operators __somewhere__ and __everywhere__. All these operators may be decorated with a distance expression and a distance interval. The distance expression consists of an expression that is used to compute the length of an edge. If omitted, the real value 1.0 is used. Let us consider the following property 
