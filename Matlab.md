@@ -100,9 +100,10 @@ result = boolSpTempMonitor.monitor(spatialModel,time,values);
 ``` 
 Similarly to the temporal example there are 5 steps:
 - STEP 1: define a spatio-temporal signal. This signal is stored in dataInput.mat and it is composed of three parts: 
-    - time:
-    - spatialModel:
-    - values:
+    - time: an array of time points at which observations are provided;
+    - spatialModel: an array of MATLAB specifying the spatial structure (a graph structures) at each point in time;
+    - values: a map (a cell array), with a cell for each node. In each cell, there is a matrix (n×m) where each row 
+represents the values of the signals at the timepoints specified by time (with n equal to the number of time points and m the number of the considered signals)
 
 - STEP 2: loading the Moonlight Script. In this case, we load the script saved in a string array variable named `script`. We use the method `loadFromText` of the class `ScriptLoader`.
 - STEP 3 (optional): we can change the domain of the script on the fly by using one of the two methods `setMinMaxDomain()`  or `setBooleanDomain()` to set the MinMax or Boolean Domain, respectively.
