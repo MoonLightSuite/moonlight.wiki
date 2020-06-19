@@ -5,17 +5,17 @@ It supports the specification of properties written with the *Reach and Escape L
  ([STL](https://link.springer.com/chapter/10.1007/978-3-642-15297-9_9)) with a number of spatial operators that permit to described complex spatial behaviors as beeing surround, reaching  target locations and escaping from specific regions. 
 ([more details]())
 <!-- The monitoring procedure is done with respect a single spatio-temporal trajecotry. Given a spatial configuration, a trajectory and a property the tool returns a spatio-temporal signal that describes the satisfaction of the property in each location and at each time.
-The tool supports two type of semantics (satisfaction), the Boolean and the quantitative semantics.
+The tool supports two types of semantics (satisfaction), the Boolean and the quantitative semantics.
 Choosing the Boolean semantics the tool returns a Boolean satisfaction signal, that tells at each time in each location if the trajectory satisfies or not the property, choosing instead the Quantitative semantics the tool returns a real-value signal that corresponds to the value of satisfaction of the property.
 -->
 ## Wrappers
-We have defined two wrappers around the Java MoonLight implementation, one for [Python](https://github.com/MoonLightSuite/MoonLight/wiki/Python) and one for [Matlab](https://github.com/MoonLightSuite/MoonLight/wiki/Matlab). Please consider the dedicated section for more details.
+We have defined two wrappers around the Java MoonLight implementation, one for [MATLAB](https://github.com/MoonLightSuite/MoonLight/wiki/Matlab) and one for [Python](https://github.com/MoonLightSuite/MoonLight/wiki/Python) which is currently under development. Please consider the dedicated sections for more details.
 ## Getting Started 
-First, you need to download JAVA and set the environmental variable
+First, you need to download JAVA (version 8) and set the environmental variable
 
 `JAVA_HOME= path to JAVA home directory`
 
-Then you need to get or generate the executable for Python or Matlab. 
+Then you need to get or generate the executable for Python or MATLAB. 
 
 First, you need to clone our repository
 
@@ -23,7 +23,7 @@ First, you need to clone our repository
 
 or download it ([link](https://github.com/MoonLightSuite/MoonLight/archive/master.zip)).
  
-Then you need to compile it by executing the following Gradle tasks in a prompt window 
+Then you need to compile it by executing the following Gradle tasks in the console
 
 `$ ./gradlew clean` \
 `$ ./gradlew distribute`\
@@ -31,11 +31,11 @@ Then you need to compile it by executing the following Gradle tasks in a prompt 
 
 This tasks will generate a folder named __distribution__ which contains three folders: 
 - _java:_ it contains the moonlight.jar 
-- _matlab:_ it contains all the necessary files to execute Moonlight form Matlab and some examples
-- _python:_ it contains all the necessary files to execute Moonlight form Python and some examples
+- _matlab:_ it contains all the necessary files to execute MoonLight form MATLAB and some examples
+- _python:_ it contains all the necessary files to execute MoonLight form Python and some examples
 
 Please visit the dedicated section if you need more information:
-- [Matlab](https://github.com/MoonLightSuite/MoonLight/wiki/Matlab) 
+- [MATLAB](https://github.com/MoonLightSuite/MoonLight/wiki/Matlab) 
 - [Python](https://github.com/MoonLightSuite/MoonLight/wiki/Python) 
 
 
