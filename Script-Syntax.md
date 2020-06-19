@@ -68,8 +68,10 @@ P3 = somewhere(dist)[0,300] (battery > 0.5))
 ```
 P3 is satisfied (at a given location) whenever there is a node at a distance between 0 and 300 having a battery greater than 0.5.
 
-The __everywhere__ operator works in a similar way, however, it requires that its subformula all nodes satisfying the distance constraints.
+The __everywhere__ operator works in a similar way, however, it requires that its subformula holds in  all nodes satisfying the distance constraints.
 ```
 P4 = everywhere(dist)[0, 10]{eventually[0,5](battery > 0.5)}
 ```
-More details and examples about STREL can be found [here]()
+P4  holds if each node can reach a node in less than 10 hops where the battery is greater than 0.5 in at least one time step in the next 5 time units.
+
+More details and examples about STREL can be found [here](https://dl.acm.org/doi/10.1145/3127041.3127050)
