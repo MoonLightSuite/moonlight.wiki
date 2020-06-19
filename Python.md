@@ -1,2 +1,1 @@
-## Installation
-## Example
+This section is under development.
