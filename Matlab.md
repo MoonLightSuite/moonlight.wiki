@@ -74,15 +74,18 @@ In this case, we define the MoonLight Script directly in the Matlab Script, see 
 clear;
 close all;
 
-%% STEP 1: define a spatio-temporal signal.
-load('dataInput.mat');
-
+%% STEP 1: define a spatial-temporal signal.
+numSteps        = 10;   % number of frames
+num_nodes       = 10;    % number of nodes
+framePlot = false; % to enable or disable the plot of the graph
+% see the sensorModel function for the description of the output
+[~,spatialModel, time, values]= sensorModel(num_nodes,numSteps, framePlot);
 
 script= [
 "signal { int nodeType; real battery; real temperature; }",...
 "space {edges { int hop; real dist; }}",...
 "domain boolean;",... 
-"formula MyFirstFormula = ( nodeType==3 ) reach (hop)[0, 1] ( nodeType==2 ) ;"
+"formula P1 = ( nodeType==3 ) reach (hop)[0, 5] ( nodeType==1 ) ;"
 ];
 
 %% STEP 2: loading the Moonlight Script for a stringArray variable (i.e., script)
@@ -98,7 +101,7 @@ boolSpTempMonitor = moonlightScript.getMonitor("MyFirstFormula");
 result = boolSpTempMonitor.monitor(spatialModel,time,values);
 
 ``` 
-Similarly to the temporal example there are 5 steps:
+Similarly to the temporal example, there are 5 steps:
 - STEP 1: define a spatio-temporal signal. This signal is stored in dataInput.mat and it is composed of three parts: 
     - time: an array of time points at which observations are provided;
     - spatialModel: an array of MATLAB specifying the spatial structure (a graph structures) at each point in time;
