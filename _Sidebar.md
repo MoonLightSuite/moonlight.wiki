@@ -4,6 +4,4 @@
     * [Installation](https://github.com/MoonLightSuite/MoonLight/wiki/Matlab#installation)
     * [Getting Started](https://github.com/MoonLightSuite/MoonLight/wiki/Matlab#getting-started)
   * [Python](https://github.com/MoonLightSuite/MoonLight/wiki/Python)
-    * [Installation]()
-    * [Getting Started]()
   * [License](https://github.com/MoonLightSuite/MoonLight/wiki/License)
