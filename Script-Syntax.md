@@ -18,9 +18,9 @@ The script (line 1) starts with the definition of the domains of the input signa
 
 As domains, the node type is represented by an integer (int) and the battery and temperature by real values (real).
 
-#### Definition of  Spatial structures domain (line 2)
+#### Definition of Spatial structures domain (line 2)
 Spatial structures in STREL can change over time. This enables to model the behaviour of the mobile nodes in our example by updating edges and edge labels.
-The edges can have more than one label with different domain. These are defined in line 2 of our example. 
+The edges can have more than one label with different domains. 
 In this case, we have two labels: hop having type int domain, and dust with type real. Note that, if one is only interested in temporal properties, this part is omitted in the script. 
 
 #### Definition of monitoring semantics (line 3)
@@ -37,16 +37,16 @@ Formulas are built by using standard Boolean operators:
 - implication: =>
 
 #### Atomic Expression 
-An atomic expression  consists  of Boolean expressions on  signal  variables like, for instance
+An atomic expression  consists  of Boolean expressions on  signal variables
 ```
 (battery > 0.5) | (nodeType == 2)
 ```
 As expected, the interpretation of atomic formulas depends on the domain of the monitoring. 
 
 #### Temporal Properties 
-Temporal properties are specified via the standard __until__ and __since__ operators from which we can derive the future __eventually__ and __always__ operators and the corresponding past variants, __once__ and __historically__.
+Temporal properties are specified via the standard __until__ and __since__ operators from which we can derive the future __eventually__ and __globally__ operators and the corresponding past variants, __once__ and __historically__.
 
-All these operators may take an interval of the form [exp1,exp2] to define where the property should be evaluated. Such an interval can be omitted in case of unbounded temporal operators.
+All these operators may take an interval of the form [exp1,exp2] to define where the property should be evaluated. exp1 and exp2 can be algebraic operations. Such an interval can be omitted in the case of unbounded temporal operators.
 
 Examples:
 ```
@@ -54,16 +54,17 @@ formula phi1 = eventually[1,2](battery > 0.5)
 formula phi2 = globally(X > 2)
 formula phi3 = once[1,2](battery > 0.5)
 formula phi4 = historically[3,4](X > 2)
+formula phi5(real a, real b) = historically[3+a,4+a](X > b)
 ```
+There is also the possibility of define formulas with parameters. Consider, for example, phi5 where we use 2 real parameters a and b.
 
 #### Spatio-temporal Properties
-
 Spatial modalities, instead, are __reach__ and __escape__ operators, and the derivable operators __somewhere__ and __everywhere__. All these operators may be decorated with a distance expression and a distance interval. The distance expression consists of an expression that is used to compute the length of an edge. If omitted, the real value 1.0 is used. Let us consider the following property 
 
 ```
 P1 = (nodeType==3)reach(hop)[0, 1]{(nodeType==1)|(nodeType==2)}
 ```
-P1 holds if from a node of type3 (an end device), we can reach a node of type1 or 2(a coordinatoror a router), following a path in the spatial graph such that the hop distance along this path (i.e. its number of edges) is not bigger than 1.
+P1 holds if from a node of type3 (an end device), we can reach a node of type1 or 2(a coordinator or a router), following a path in the spatial graph such that the hop distance along this path (i.e. its number of edges) is not bigger than 1.
 
 The other operator of STREL, __escape__, can be used to express the ability to move away from a given point. Let us consider the following property
 
