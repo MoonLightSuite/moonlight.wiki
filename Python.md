@@ -1,1 +1,1 @@
-This section is under development.
+The Python interface is under development. If you want a preview, please consider the folder *distribution/python*.
