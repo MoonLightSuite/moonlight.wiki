@@ -113,7 +113,7 @@ represents the values of the signals at the time points specified by time (with 
 - STEP 3 (optional): we can change the domain of the script on the fly by using one of the two methods `setMinMaxDomain()`  or `setBooleanDomain()` to set the MinMax or Boolean Domain, respectively.
 - STEP 4: getting the monitor associated with a target formula. We use the method `getMonitor("P3")` which accepts as an argument the name of the formula that we want to use. 
 - STEP 5: finally, we use the generated monitor (i.e., `boolSpTempMonitor`) to monitor a compatible spatio-temporal signal. We use the `monitor` method which accepts the spatio-temporal signal (i.e., spatialModel, time and  values). 
-The result is a matrix a number of row equals the location size (10 in this case). Each row stores the temporal signal of the property in that location. We recall that a temporal signal is a matrix: the first column represents the time points and the second column the value of the semantics at each time point. 
+The result is a matrix a number of row equals the location size (10 in this case). Each nth-row stores the monitor result of the formula in the nth location. The monitor result is a temporal signal that we save in a matrix: the first column represents the time points and the second column the value of the semantics of the formula at each time point. 
 
 ``` 
 result(3,:,1) =  [ 1     2     3     4     5     6     7 ]
