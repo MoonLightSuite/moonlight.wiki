@@ -27,8 +27,8 @@ Then you need to compile it by executing the following Gradle tasks in the conso
 
 This tasks will generate a folder, named __distribution__, which contains three folders: 
 - _java:_ it contains the moonlight.jar 
-- _matlab:_ it contains all the necessary files to execute MoonLight form MATLAB and some examples
-- _python:_ it contains all the necessary files to execute MoonLight form Python and some examples
+- _matlab:_ it contains all the necessary files to execute MoonLight from MATLAB and some examples
+- _python:_ it contains all the necessary files to execute MoonLight from Python and some examples
 
 Please, consider that every time you will execute these tasks, the distribution folder will be replaced with a new one. 
 
