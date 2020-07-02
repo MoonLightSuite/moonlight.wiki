@@ -113,7 +113,7 @@ represents the values of the signals at the time points specified by time (with 
 - STEP 2: loading the MoonLight Script. In this case, we load the script saved in a string array variable named `script`. We use the method `loadFromText` of the class `ScriptLoader`
 - STEP 3 (optional): we can change the default domain of the script by using one of the two methods `setMinMaxDomain()`  or `setBooleanDomain()` to set the MinMax or Boolean domain, respectively.
 - STEP 4: getting the monitor associated with a target formula. We use the method `getMonitor("P3")` which accepts as an argument the name of the formula that we want to use. 
-- STEP 5: finally, we use the generated monitor (i.e., `spTempMonitor`) to monitor a properspatio-temporal signal. We use the `monitor` method which accepts the spatio-temporal signal (i.e., spatialModel, time, and values). 
+- STEP 5: finally, we use the generated monitor (i.e., `spTempMonitor`) to monitor a proper spatio-temporal signal. We use the `monitor` method which accepts the spatio-temporal signal (i.e., spatialModel, time, and values). 
 The result is a matrix with a number of rows equals to the location size (10 in this case). Each nth-row stores the monitor result of the formula in the nth location. The monitor result is a temporal signal that we save as a matrix: the first column represents the time points and the second column the value of the semantics of the formula at each time point. See below. 
 
 ``` 
