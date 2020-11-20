@@ -22,7 +22,7 @@ or download it ([link](https://github.com/MoonLightSuite/MoonLight/archive/maste
 Then you need to compile it by executing the following Gradle tasks in the console
 
 `$ ./gradlew clean` \
-`$ ./gradlew distribute`\
+`$ ./gradlew distribution`\
 `$ ./gradlew release`
 
 This tasks will generate a folder, named __distribution__, which contains three folders: 
