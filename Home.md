@@ -7,19 +7,13 @@ It supports the specification of properties written with the *Reach and Escape L
 MoonLightis implemented in Java, but it features also a  [MATLAB](https://github.com/MoonLightSuite/MoonLight/wiki/Matlab) interface that allows the monitoring of spatio-temporal signals generated within the MATLAB framework. A [Python](https://github.com/MoonLightSuite/MoonLight/wiki/Python) Interface is under development.
 
 ## Getting Started 
-First, you need to download JAVA (version 8) and set the environmental variable
-
-`JAVA_HOME= path to JAVA home directory`
-
-Then you need to get or generate the executable for Python or MATLAB. 
-
 First, you need to clone our repository
 
 `$ git clone https://github.com/MoonLightSuite/MoonLight.git`
 
 or download it ([link](https://github.com/MoonLightSuite/MoonLight/archive/master.zip)).
  
-Then you need to compile it by executing the following Gradle tasks in the console
+To generate the executable for Python or MATLAB, you need to compile it by executing the following Gradle tasks in the console
 
 `$ ./gradlew clean` \
 `$ ./gradlew distribution`\
