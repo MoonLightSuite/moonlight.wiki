@@ -1,0 +1,21 @@
+
+## Including the core as a Java dependency
+You can include the last release of the Moonlight core as a dependency by:
+ - [Authenticating to Github Packages](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-gradle-registry#authenticating-to-github-packages)
+ - Including the following code in `build.gradle.kts` (Kotlin script):
+```
+repositories {
+    maven {
+        url = uri("https://maven.pkg.github.com/MoonlightSuite/Moonlight")
+        credentials {
+            username = project.findProperty("gpr.user") as String? ?: System.getenv("USERNAME")
+            password = project.findProperty("gpr.key") as String? ?: System.getenv("TOKEN")
+        }
+    }
+}
+
+dependencies {
+    implementation("eu.quanticol.moonlight:core")
+}
+```
+More on Github Packages [here](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-gradle-registry#using-a-published-package).
