@@ -1,6 +1,6 @@
   * [Moonlight](https://github.com/MoonLightSuite/MoonLight/wiki)
   * [Script Syntax](https://github.com/MoonLightSuite/MoonLight/wiki/Script-Syntax)
-  * [Java] (https://github.com/MoonLightSuite/MoonLight/wiki/Java-dependency)
+  * [Java](https://github.com/MoonLightSuite/MoonLight/wiki/Java-dependency)
   * [Matlab](https://github.com/MoonLightSuite/MoonLight/wiki/Matlab)
     * [Installation](https://github.com/MoonLightSuite/MoonLight/wiki/Matlab#installation)
     * [Getting Started](https://github.com/MoonLightSuite/MoonLight/wiki/Matlab#getting-started)
