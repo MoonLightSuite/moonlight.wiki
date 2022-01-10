@@ -4,7 +4,7 @@ MoonLight is a light-weight Java-tool for monitoring temporal, spatial and spati
 It supports the specification of properties written with the *Reach and Escape Logic* ([STREL](https://dl.acm.org/citation.cfm?id=3127050)). STREL is a linear-time temporal logic, in particular, it extends the *Signal Temporal Logic*
  ([STL](https://link.springer.com/chapter/10.1007/978-3-642-15297-9_9)) with a number of spatial operators that permit to described complex spatial behaviors as being surround, reaching target locations, and escaping from specific regions.
  
-MoonLight is implemented in Java, but it features also a  [MATLAB](https://github.com/MoonLightSuite/MoonLight/wiki/Matlab) interface that allows the monitoring of spatio-temporal signals generated within the MATLAB framework. A [Python](https://github.com/MoonLightSuite/MoonLight/wiki/Python) Interface is under development.
+MoonLight is implemented in Java, where it can be added as a [dependency](https://github.com/MoonLightSuite/MoonLight/wiki/Java-dependency), but it features also a  [MATLAB](https://github.com/MoonLightSuite/MoonLight/wiki/Matlab) interface that allows the monitoring of spatio-temporal signals generated within the MATLAB framework. A [Python](https://github.com/MoonLightSuite/MoonLight/wiki/Python) Interface is under development.
 
 ## Getting Started 
 First, you need to clone our repository
