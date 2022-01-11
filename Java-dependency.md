@@ -2,7 +2,7 @@
 ## Including the core as a Java dependency
 You can include the last release of the Moonlight core as a dependency by:
  - [Authenticating to Github Packages](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-gradle-registry#authenticating-to-github-packages)
- - Adding in your `gradle.properties` file, replacing `USERNAME` with your GitHub username, and `TOKEN` with your personal access token the following:
+ - Adding in your `gradle.properties` file (replacing `USERNAME` with your GitHub username, and `TOKEN` with your personal access token) the following:
 ```
 gpr.user=USERNAME
 gpr.key=TOKEN
