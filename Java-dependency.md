@@ -20,7 +20,7 @@ repositories {
 }
 
 dependencies {
-    implementation("eu.quanticol.moonlight:core")
+    implementation("eu.quanticol.moonlight:core:1.0-SNAPSHOT")
 }
 ```
 More on Github Packages [here](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-gradle-registry#using-a-published-package).
