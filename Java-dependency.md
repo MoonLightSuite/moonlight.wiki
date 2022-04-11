@@ -8,7 +8,7 @@ gpr.user=USERNAME
 gpr.key=TOKEN
 ```
  - Including the following code in `build.gradle.kts` (Kotlin script):
-```
+```kt
 repositories {
     maven {
         url = uri("https://maven.pkg.github.com/MoonlightSuite/Moonlight")
