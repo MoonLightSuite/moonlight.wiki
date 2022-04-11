@@ -23,7 +23,8 @@ This tasks will generate a folder, named __distribution__, which contains three 
 - _matlab:_ it contains all the necessary files to execute MoonLight from MATLAB and some examples
 - _python:_ it contains all the necessary files to execute MoonLight from Python and some examples
 
-Please, consider that every time you will execute these tasks, the distribution folder will be replaced with a new one. 
+![Please, consider that every time you will execute these tasks, the distribution folder will be replaced with a new one. 
+](https://img.shields.io/static/v1?label=&message=Please%2C%20consider%20that%20every%20time%20you%20will%20execute%20these%20tasks%2C%20the%20distribution%20folder%20will%20be%20replaced%20with%20a%20new%20one.&color=orange)
 
 For more information visit the dedicated sections:
 - [MATLAB](https://github.com/MoonLightSuite/MoonLight/wiki/Matlab) (:warning: legacy)
