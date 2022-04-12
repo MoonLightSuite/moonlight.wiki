@@ -10,16 +10,17 @@ Note: If you want to work with Moonlight on python, you either have to put your 
 
 
 All the examples at the moment can be found in the same directory as the moonlight.py file.
+They are mainly made to be accessed as Jupyter notebook. 
+You can open them via modern IDEs, or by launching them in command line interface via: `jupyter notebook`.
 
 ## Getting Started
 ### Temporal Example
-Let start from a simple example (_getting_started_) 
+Let's start from a simple example (_getting_started_) 
 
-
-```
-## STEP 1: generate the  signal
-time =list(np.arange(0,10,0.05))
-f1,f2 = np.sin(time),np.cos(time)
+#### STEP 1: generate the  signal
+```py
+time = list(np.arange(0,10,0.05)) # we build a list of 10 time points, starting from 0 and incrementing by 0.5
+f1,f2 = np.sin(time),np.cos(time) # 
 
 ## STEP 2: describe and load the property
 script = """
