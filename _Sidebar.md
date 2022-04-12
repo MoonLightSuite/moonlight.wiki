@@ -6,4 +6,7 @@
     * [Getting Started](https://github.com/MoonLightSuite/MoonLight/wiki/Matlab#getting-started)
   * [Python](https://github.com/MoonLightSuite/MoonLight/wiki/Python)
     * [Preliminaries](https://github.com/MoonLightSuite/MoonLight/wiki/Python#Preliminaries)
+    * [Temporal Example] (https://github.com/MoonLightSuite/MoonLight/wiki/Python#temporal-example)
+    * [Spatio-Temporal Example] (https://github.com/MoonLightSuite/MoonLight/wiki/Python#spatio-temporal-example
+    * [Further examples] https://github.com/MoonLightSuite/MoonLight/wiki/Python#further-examples
   * [License](https://github.com/MoonLightSuite/MoonLight/wiki/License)
