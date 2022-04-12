@@ -3,20 +3,25 @@ The Python interface can be accessed in _distribution/python_.
 ## Preliminaries
 To work with the python interface, you need to have the `jnius` library (which can be installed via pip as "pyjnius"), and a Java 8+ JDK available on the `PATH` environment variable.
 
-> :warning: WARNING: There are currently issues in running Moonlight from Anaconda. 
+> :warning: WARNING: There are issues currently in running Moonlight from Anaconda/Conda/Miniconda. 
 > Please prefer standard python installations (or pyenv on MacOS)!
 
 Note: If you want to work with Moonlight on python, you either have to put your code in the `distribution` directory, or you have to copy the `moonlight.py` file and the `jar` directory in your working directory.
 
 
 All the examples at the moment can be found in the same directory as the moonlight.py file.
-They are mainly made to be accessed as Jupyter notebook. 
-You can open them via modern IDEs, or by launching them in command line interface via: `jupyter notebook`.
+They are mainly made to be accessed as Jupyter notebooks. 
+You can open them via modern IDEs, or by launching them in command-line interface via: `jupyter notebook`.
 
 ## Getting Started
-### Temporal Example
-Let's start from a simple example. You can paste the code blocks in your IDE or run the jupyter notebook directly (_getting_started.py_) 
+Let's start with a few simple examples. You can paste the code blocks in your IDE or run the jupyter notebook directly (_getting_started.py_) 
 
+### Temporal Example
+We present now a basic usage for a temporal script. In this scenario, there are two formulas: *future* and *past*, while the domain is Boolean.\
+The signal should be composed of two real values, represented by the variables x and y.\
+
+For more details about Moonlight scripts, please visit the dedicated [section](https://github.com/MoonLightSuite/MoonLight/wiki/Script-Syntax)
+5 key steps can be identified:
 #### STEP 1: generate the  signal
 ```py
 time = list(np.arange(0,10,0.05)) # we build a list of 10 time points, starting from 0 and incrementing by 0.5
@@ -24,6 +29,7 @@ f1,f2 = np.sin(time),np.cos(time) # we define a sinusoidal signal on the provide
 ```
 
 #### STEP 2: describe and load the property
+We use the method `loadFromText` to load a script directly from a StringArray. We use the method `loadFromFile` of the MATLAB class `ScriptLoader`. In the same class, There is also the method named `loadFromFile` to load a moolight script. We use this method in the next example reported below.
 ```py
 # we simply want a 2-d real-valued signal and we want to evaluate the formulae by boolean semantics.
 # We consider two basic formulae: 
@@ -39,34 +45,26 @@ moonlightScript = ScriptLoader.loadFromText(script). # we load from the 'script'
 ```
 
 #### STEP 3 (optional): change the domain on the fly
+We can decide to change the domain of the script by using one of the two methods `setMinMaxDomain()`  or `setBooleanDomain()` to set the minmax or Boolean Domain, respectively.
 ````py
 moonlightScript.setMinMaxDomain(); # MinMaxDomain represents a robustness domain defined on double numbers
 ````
 
 #### STEP 4: getting the monitor associated with a target formula
+We use the method `getMonitor("future")` which accepts the name of the formula we are going to use. 
 ```py
 boolFutureMonitor = moonlightScript.getMonitor("future"); # returns a monitor for the formula called 'future'
 ```
 
 #### STEP 5: monitor the signal 
+At last, we can use the generated monitor (futureMonitor) to monitor a proper temporal signal. The method is `monitor(time,signals)`. 
 ```py
-space = list(zip(f1,f2)) # we prepare a list of pairs (x, y) that will be provided as input to the monitor
-result = np.array(futureMonitor.monitor(time,space)) # we execute and collect the results from the monitor, 
-                                                     # feeding it with the time points and the data
+signals = list(zip(f1,f2)) # we prepare a list of pairs (x, y) that will be provided as input to the monitor
+boolFutureMonitorResult = np.array(futureMonitor.monitor(time,signals)) # we execute and collect the results from the monitor, 
+                                                       # feeding it with the time points and the data
 ```
 
-As you can see, it is a temporal script, there are two formulas: *future* and *past* and the domain is Boolean.\
-The signal should be composed of two real values, represented by the variable x and y.\
-For more details about Moonlight scripts, please visit the dedicated [section](https://github.com/MoonLightSuite/MoonLight/wiki/Script-Syntax)
-
-As you can see there are 5 steps: 
-- STEP 1: define a temporal signal 
-- STEP 2: describing and loading the MoonLight Script. We use the method `loadFromText` to load a script directly from a StringArray. We use the method `loadFromFile` of the MATLAB class `ScriptLoader`. In the same class, There is also the method named `loadFromFile` to load a moolight script. We use this method in the next example reported below.
-- STEP 3 (optional): we can decide to change the domain of the script by using one of the two methods `setMinMaxDomain()`  or `setBooleanDomain()` to set the minmax or Boolean Domain, respectively.
-- STEP 4: getting the monitor associated with a target formula. We use the method `getMonitor("future")` which accepts the name of the formula we are going to use. 
-- STEP 5: finally we can use the generated monitor (futureMonitor) to monitor a proper temporal signal. The method is `monitor(time,signals)`. 
-
-`futureMonitorResult` is a matrix containing the output signal (i.e., generated by the monitor). 
+`boolFutureMonitorResult` is a matrix containing the output signal (i.e., generated by the monitor). 
 The first column represents the time step, the second column the values associated with each time step. 
 ```py
 boolFutureMonitorResult = 
@@ -77,3 +75,4 @@ boolFutureMonitorResult =
  [9.750000000000002, 1.0]]
 
 ``` 
+
