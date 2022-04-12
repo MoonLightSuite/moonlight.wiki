@@ -18,9 +18,9 @@ Let's start with a few simple examples. You can paste the code blocks in your ID
 
 ### Temporal Example
 We present now a basic usage for a temporal script. In this scenario, there are two formulas: *future* and *past*, while the domain is Boolean.\
-The signal should be composed of two real values, represented by the variables x and y.\
+The signal should be composed of two real values, represented by the variables x and y.
 
-For more details about Moonlight scripts, please visit the dedicated [section](https://github.com/MoonLightSuite/MoonLight/wiki/Script-Syntax)
+For more details about Moonlight scripts, please visit the dedicated [section](https://github.com/MoonLightSuite/MoonLight/wiki/Script-Syntax).\
 5 key steps can be identified:
 #### STEP 1: generate the  signal
 ```py
