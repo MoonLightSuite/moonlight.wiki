@@ -15,14 +15,16 @@ You can open them via modern IDEs, or by launching them in command line interfac
 
 ## Getting Started
 ### Temporal Example
-Let's start from a simple example (_getting_started_) 
+Let's start from a simple example. You can paste the code blocks in your IDE or run the jupyter notebook directly (_getting_started.py_) 
 
 #### STEP 1: generate the  signal
 ```py
 time = list(np.arange(0,10,0.05)) # we build a list of 10 time points, starting from 0 and incrementing by 0.5
-f1,f2 = np.sin(time),np.cos(time) # 
+f1,f2 = np.sin(time),np.cos(time) # we define a sinusoidal signal on the provided 
+```
 
-## STEP 2: describe and load the property
+#### STEP 2: describe and load the property
+```py
 script = """
 signal { real x; real y;}
 domain boolean; 
@@ -30,14 +32,20 @@ formula future = globally [0, 0.2]  (x > y);
 formula past = historically [0, 0.2]  (x > y);
 """
 moonlightScript = ScriptLoader.loadFromText(script)
+```
 
-## STEP 3 (optional): change the domain on the fly
-moonlightScript.setMinMaxDomain();
+#### STEP 3 (optional): change the domain on the fly
+````py
+moonlightScript.setMinMaxDomain(); # MinMaxDomain represents a robustness domain defined on double numbers
+````
 
-## STEP 4: getting the monitor associated with a target formula
+#### STEP 4: getting the monitor associated with a target formula
+```py
 boolFutureMonitor = moonlightScript.getMonitor("future");
+```
 
-## STEP 5: monitor the signal 
+#### STEP 5: monitor the signal 
+```py
 space = list(zip(f1,f2))
 result = np.array(futureMonitor.monitor(time,space))
 ```
