@@ -3,7 +3,7 @@ The Python interface can be accessed in _distribution/python_.
 ## Preliminaries
 To work with the python interface, you need to have the `jnius` library (which can be installed via pip as "pyjnius"), and a Java 8+ JDK available on the `PATH` environment variable.
 
-> WARNING: There are currently issues in running Moonlight from Anaconda. 
+> :warning: WARNING: There are currently issues in running Moonlight from Anaconda. 
 > Please prefer standard python installations (or pyenv on MacOS)!
 
 Note: If you want to work with Moonlight on python, you either have to put your code in the `distribution` directory, or you have to copy the `moonlight.py` file and the `jar` directory in your working directory.
@@ -25,13 +25,17 @@ f1,f2 = np.sin(time),np.cos(time) # we define a sinusoidal signal on the provide
 
 #### STEP 2: describe and load the property
 ```py
+# we simply want a 2-d real-valued signal and we want to evaluate the formulae by boolean semantics.
+# We consider two basic formulae: 
+#      'future', that checks that x is greater than y for the next 0.2 times, and 
+#.     'past' that does the same for the previous 0.2 times
 script = """
 signal { real x; real y;}
 domain boolean; 
 formula future = globally [0, 0.2]  (x > y);
 formula past = historically [0, 0.2]  (x > y);
 """
-moonlightScript = ScriptLoader.loadFromText(script)
+moonlightScript = ScriptLoader.loadFromText(script). # we load from the 'script' variable the MoonLightScript to evaluate
 ```
 
 #### STEP 3 (optional): change the domain on the fly
@@ -41,13 +45,14 @@ moonlightScript.setMinMaxDomain(); # MinMaxDomain represents a robustness domain
 
 #### STEP 4: getting the monitor associated with a target formula
 ```py
-boolFutureMonitor = moonlightScript.getMonitor("future");
+boolFutureMonitor = moonlightScript.getMonitor("future"); # returns a monitor for the formula called 'future'
 ```
 
 #### STEP 5: monitor the signal 
 ```py
-space = list(zip(f1,f2))
-result = np.array(futureMonitor.monitor(time,space))
+space = list(zip(f1,f2)) # we prepare a list of pairs (x, y) that will be provided as input to the monitor
+result = np.array(futureMonitor.monitor(time,space)) # we execute and collect the results from the monitor, 
+                                                     # feeding it with the time points and the data
 ```
 
 As you can see, it is a temporal script, there are two formulas: *future* and *past* and the domain is Boolean.\
