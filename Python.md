@@ -1,11 +1,15 @@
-The Python interface is contained in _distribution/python_.
-The interface is still under development so please be patient and directly contact us for any problem.
+The Python interface can be accessed in _distribution/python_.
 
-Note that it currently relies on the jnius library (which on Windows is available via pip as "pyjnius").
+## Preliminaries
+To work with the python interface, you need to have the `jnius` library (which can be installed via pip as "pyjnius"), and a Java 8+ JDK available on the `PATH` environment variable.
 
-WARNING: There are current issues in running Moonlight from Anaconda. Please prefer standard python installations!
+> WARNING: There are currently issues in running Moonlight from Anaconda. 
+> Please prefer standard python installations (or pyenv on MacOS)!
 
-All the examples at the moment can be found in the same folder as the moonlight.py file.
+Note: If you want to work with Moonlight on python, you either have to put your code in the `distribution` directory, or you have to copy the `moonlight.py` file and the `jar` directory in your working directory.
+
+
+All the examples at the moment can be found in the same directory as the moonlight.py file.
 
 ## Getting Started
 ### Temporal Example
@@ -59,3 +63,6 @@ boolFutureMonitorResult =
  [9.750000000000002, 1.0]]
 
 ``` 
+
+## Issues?
+Please note that Moonlight and its interfaces are still under active development. In case of any issue, file a new issue on Github, or reach us directly on any communication channel!
