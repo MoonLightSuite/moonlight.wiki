@@ -14,7 +14,7 @@ They are mainly made to be accessed as Jupyter notebooks.
 You can open them via modern IDEs, or by launching them in command-line interface via: `jupyter notebook`.
 
 ## Getting Started
-Let's start with a few simple examples. You can paste the code blocks in your IDE or run the jupyter notebook directly (_getting_started.py_) 
+Let's start with a few simple examples. You can paste the code blocks in your IDE or run the jupyter notebook directly (_getting_started.ipynb_) 
 
 ### Temporal Example
 We present now a basic usage for a temporal script. In this scenario, there are two formulas: *future* and *past*, while the domain is Boolean.\
@@ -77,3 +77,39 @@ boolFutureMonitorResult =
 ``` 
 
 ### Spatio-Temporal Example
+In this example we are considering a spatial formula that is loaded from the file `script.mls`.
+#### STEP 1: we load the script and initialize the monitor
+```py
+scriptPath = "script.mls"
+moonlightScript = ScriptLoader.loadFromFile(scriptPath)
+monitor = moonlightScript.getMonitor("MyFirstFormula")
+```
+
+#### STEP 2: we define the spatial model
+We now define the spatial model of interest.\
+It will be defined as a list of triples; to express that `0 <-> 3` has distance 1, we write `[0, 3, 1]`.
+```py
+graph = [[[0.0, 1.0, 1.0], [0.0, 3.0, 1.0], [0.0, 4.0, 1.0], 
+          [1.0, 0.0, 1.0], [1.0, 4.0, 1.0], [1.0, 2.0, 1.0], 
+          [2.0, 1.0, 1.0], [2.0, 4.0, 1.0], [2.0, 3.0, 1.0], 
+          [3.0, 0.0, 1.0], [3.0, 2.0, 1.0], [3.0, 4.0, 1.0],
+          [4.0, 0.0, 1.0], [4.0, 1.0, 1.0], [4.0, 2.0, 1.0], 
+          [4.0, 3.0, 1.0]]]
+locationTimeArray = [0.0] # the time points at which the spatial model changes. In this case it is constant
+```
+#### STEP 3: we define the signal
+```py
+signal = [[[1.0]], [[3.0]], [[3.0]], [[3.0]], [[3.0]]] # We have a simple 1-d signal
+```
+
+#### STEP 4: we execute the monitoring and collect the results
+When doing spatio-temporal monitoring, we also have to pass to the monitor the spatial model (i.e. the graph) and its evolution over time (i.e. the `locationTimeArray`)
+```py
+result = monitor.monitor(locationTimeArray,graph,locationTimeArray,signal)
+```
+
+### Further examples
+Other examples are available on some more concrete use cases:
+* `bike.ipynb`: shows the evaluation of properties for a bike-sharing settings over real data
+* `pancreas.ipynb`: shows monitoring applied to the simulation of a pancreas model
+* `stoc_sim.ipynb`: shows monitoring applied to the simulation of a stochastic model
