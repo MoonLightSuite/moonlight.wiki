@@ -63,6 +63,3 @@ boolFutureMonitorResult =
  [9.750000000000002, 1.0]]
 
 ``` 
-
-## Issues?
-Please note that Moonlight and its interfaces are still under active development. In case of any issue, file a new issue on Github, or reach us directly on any communication channel!
