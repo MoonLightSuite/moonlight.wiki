@@ -1,7 +1,7 @@
 The Python interface can be accessed in _distribution/python_.
 
 ## Pip package
-If you are planning to only use Moonlight in python, there is a [PyPi](https://pypi.org/project/moonlight/) package available via pip (`pip install moonlight`). 
+If you are planning to only use Moonlight in python, there is an experimental [PyPi](https://pypi.org/project/moonlight/) package available via pip (`pip install moonlight`). 
 
 The only extra requirement is that you install [Java 17+](https://www.oracle.com/de/java/technologies/downloads/#java17). 
 
