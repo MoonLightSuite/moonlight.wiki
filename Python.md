@@ -1,5 +1,10 @@
 The Python interface can be accessed in _distribution/python_.
 
+## Pip package
+If you are planning to only use Moonlight in python, there is a [PyPi](https://pypi.org/project/moonlight/) package available via pip (`pip install moonlight`). 
+
+The only extra requirement is that you install [Java 17+](https://www.oracle.com/de/java/technologies/downloads/#java17). 
+
 ## Preliminaries
 To work with the python interface, you need to have the `jnius` library (which can be installed via pip as "pyjnius"), and a Java 8+ JDK available on the `PATH` environment variable.
 
