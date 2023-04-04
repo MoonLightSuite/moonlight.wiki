@@ -1,4 +1,5 @@
-# MoonLight  [![Build Status](https://api.travis-ci.org/MoonLightSuite/MoonLight.svg?branch=master)](https://travis-ci.org/github/MoonLightSuite/MoonLight) [![codecov](https://codecov.io/gh/MoonLightSuite/MoonLight/branch/master/graph/badge.svg)](https://codecov.io/gh/MoonLightSuite/MoonLight)
+# MoonLight  [![Build Status](https://github.com/MoonLightSuite/MoonLight/actions/workflows/build.yml/badge.svg)](https://github.com/MoonLightSuite/MoonLight/actions/workflows/build.yml) [![codecov](https://codecov.io/gh/MoonLightSuite/MoonLight/branch/master/graph/badge.svg)](https://codecov.io/gh/MoonLightSuite/MoonLight)
+
 MoonLight is a lightweight Java tool for monitoring temporal, spatial, and spatio-temporal properties of distributed complex systems, such as *Cyber-Physical Systems* and *Collective Adaptive Systems*.
 
 It supports the specification of properties written with the *Reach and Escape Logic* ([STREL](https://dl.acm.org/citation.cfm?id=3127050)). STREL is a linear-time temporal logic, in particular, it extends the *Signal Temporal Logic*
