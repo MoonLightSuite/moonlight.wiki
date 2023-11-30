@@ -3,9 +3,9 @@ The Python interface can be accessed in _distribution/python_.
 ## Pip package
 If you are planning to only use Moonlight in python, there is an experimental [PyPi](https://pypi.org/project/moonlight/) package available via pip (`pip install moonlight`). 
 
-The only extra requirement is that you install [Java 17+](https://www.oracle.com/de/java/technologies/downloads/#java17). 
+The only extra requirement is that you install [Java 21+](https://www.oracle.com/de/java/technologies/downloads/#java17). 
 
-In this case you can [directly download the examples as a zip file](https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2FMoonLightSuite%2FMoonLight%2Ftree%2Fmfr-logic%2Fpython%2Fexamples) to play with them.
+In this case you can [directly download the examples as a zip file](https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2FMoonLightSuite%2Fmoonlight%2Ftree%2Fmaster%2Fexamples) to play with them.
 
 ## Preliminaries
 To work with the python interface, you need to have the `jnius` library (which can be installed via pip as "pyjnius"), and a Java 8+ JDK available on the `PATH` environment variable.
