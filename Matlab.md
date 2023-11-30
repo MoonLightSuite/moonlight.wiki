@@ -2,6 +2,7 @@
 The installation script (_install.m_) is contained in _distribution/matlab_.
 You need to execute it once. 
 
+
 ## Getting Started
 ### Temporal Example
 Let start from a simple example (_multipleMonitorSimple.m_) that you can find in _example/TemporalExamples/SimpleExamples/_
