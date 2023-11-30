@@ -2,6 +2,9 @@
 The installation script (_install.m_) is contained in _distribution/matlab_.
 You need to execute it once. 
 
+> :warning: WARNING: The Matlab integration only works with the Java 8 version of Moonlight. Refer to the [https://github.com/MoonLightSuite/moonlight/tree/java8](java8) branch to install it.
+>
+> Alternatively, we recommend to interact with it via [python](https://github.com/MoonLightSuite/moonlight/wiki/Matlab)!
 
 ## Getting Started
 ### Temporal Example
