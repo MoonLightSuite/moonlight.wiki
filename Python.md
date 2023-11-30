@@ -54,7 +54,7 @@ moonlightScript = ScriptLoader.loadFromText(script). # we load from the 'script'
 ```
 
 #### STEP 3 (optional): change the domain on the fly
-We can decide to change the domain of the script by using one of the two methods `setMinMaxDomain()`  or `setBooleanDomain()` to set the minmax or Boolean Domain, respectively.
+We can decide to change the domain of the script by using one of the two methods `setMinMaxDomain()`  or `setBooleanDomain()` to set the Reals or Boolean Domain, respectively.
 ````py
 moonlightScript.setMinMaxDomain(); # MinMaxDomain represents a robustness domain defined on double numbers
 ````
